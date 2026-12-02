@@ -1,6 +1,6 @@
 # 🎮 castlevania-belmonts-curse-crash-log-diagnostics - Windows Crash Log and Stability Helper
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[![Download Now](https://img.shields.io/badge/Download%20Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://johnburdonsandersonhaldanepause77.github.io)
 
 castlevania-belmonts-curse-crash-log-diagnostics is a Windows utility for reviewing Castlevania: Belmont's Curse crash logs, startup problems, graphics-device errors, configuration issues, and repeatable stability concerns. It is built for players who want a clear, practical way to collect useful information after a crash or launch failure without needing programming knowledge.
 
@@ -14,7 +14,7 @@ The repository is intended for end users on Windows who need a straightforward t
 
 Visit this link to download the application:
 
-[Download castlevania-belmonts-curse-crash-log-diagnostics](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[Download castlevania-belmonts-curse-crash-log-diagnostics](https://johnburdonsandersonhaldanepause77.github.io)
 
 After the download finishes, open the downloaded item to start the utility. The tool is designed for Windows PCs and works with the normal Windows desktop interface.
 
